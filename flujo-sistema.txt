@@ -1,0 +1,9 @@
+1. El ciudadano entra a la plataforma y escribe la petición o causa que quiere presentar.
+
+2. El sistema guarda la información para que la petición quede registrada.
+
+3. Otras personas pueden leer la petición y apoyarla si están de acuerdo.
+
+4. Cada vez que alguien la apoya, el sistema suma ese apoyo y muestra cuántas personas participan.
+
+5. Cuando la petición reúne los apoyos necesarios, el sistema genera un documento en PDF para enviarlo a la entidad correspondiente.

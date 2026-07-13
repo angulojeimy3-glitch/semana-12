@@ -1,0 +1,19 @@
+Modelo básico de datos
+
+Entidad: Causa
+
+id: 001
+titulo: Mejorar el alumbrado público del barrio San José
+descripcion: Solicitud para instalar nuevas luminarias y reparar las que no funcionan, con el fin de aumentar la seguridad de los habitantes durante la noche.
+fecha: 13/07/2026
+
+Esta entidad sirve para almacenar la información principal de cada petición que crean los ciudadanos.
+
+Entidad: Apoyo
+
+id: 001
+causa_id: 001
+nombre: Alejandra Caicedo
+fecha: 14/07/2026
+
+Esta entidad sirve para registrar a las personas que apoyan una causa y relacionar cada apoyo con la petición correspondiente.

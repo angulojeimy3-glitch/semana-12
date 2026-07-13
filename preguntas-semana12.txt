@@ -1,0 +1,11 @@
+Pregunta 1:
+El sistema "Petición en 3 Clics" permite que los ciudadanos creen peticiones de forma rápida y sencilla para expresar necesidades o proponer soluciones a problemas de su comunidad.
+
+Pregunta 2:
+El flujo del sistema inicia cuando un ciudadano crea una causa, el sistema la registra, otras personas pueden apoyarla, se contabilizan los apoyos y, finalmente, se genera un documento en PDF para presentarlo ante la entidad correspondiente.
+
+Pregunta 3:
+El modelo de datos está compuesto por las entidades Causa y Apoyo. La entidad Causa almacena la información de la petición y la entidad Apoyo registra a las personas que respaldan esa petición.
+
+Pregunta 4:
+La automatización se activa cuando se registra una nueva causa. El sistema envía una notificación por Telegram informando que hay una nueva petición disponible, sin compartir datos personales como cédulas, teléfonos o direcciones.

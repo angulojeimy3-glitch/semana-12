@@ -1,0 +1,7 @@
+Automatización simple con Telegram
+
+Evento: Se registra una nueva causa en la plataforma "Petición en 3 Clics".
+
+Mensaje: "Se ha creado una nueva petición ciudadana. Ingresa a la plataforma para conocer los detalles y, si estás de acuerdo, apóyala."
+
+Información que no debe enviarse: No se deben compartir números de cédula, teléfonos, direcciones, correos electrónicos, contraseñas, comentarios privados ni ningún otro dato personal de los ciudadanos para proteger su privacidad y seguridad.
